@@ -1,0 +1,1 @@
+Wiki é a documentação do repo, onde vamos ter as principais informações e duvidas sobre o mesmo 
